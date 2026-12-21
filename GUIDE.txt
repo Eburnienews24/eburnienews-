@@ -1,0 +1,29 @@
+EBURNIENEWS — GUIDE DE DÉMARRAGE
+
+CONTENU
+- index.html : page d'accueil
+- style.css : apparence du site
+- articles.js : articles affichés sur la page d'accueil
+- app.js : affichage automatique des articles
+
+PERSONNALISER LES ARTICLES
+1. Ouvrez articles.js avec un éditeur de texte.
+2. Remplacez les exemples par vos articles.
+3. Respectez la structure : categorie, titre, resume, date, auteur.
+4. Enregistrez puis republiez les fichiers sur l'hébergeur.
+
+MISE EN LIGNE GRATUITE
+Cette archive contient le site de départ, mais elle n'est pas encore publiée sur Internet.
+Pour le rendre public, créez un compte sur un hébergeur gratuit de sites statiques (par exemple Netlify ou Cloudflare Pages), puis importez le dossier du site en suivant les instructions de la plateforme.
+Vous pourrez ensuite utiliser l'adresse gratuite fournie par l'hébergeur.
+
+IMPORTANT — PUBLICATION FACILE
+Cette première version est un site statique : les articles se modifient dans articles.js avant republication. Elle ne contient pas encore de compte rédacteur ni de tableau de bord en ligne.
+Pour publier directement depuis un téléphone ou un navigateur, il faudra ajouter un système de gestion de contenu (CMS) et le configurer avec votre compte d'hébergement.
+
+À PERSONNALISER AVANT PUBLICATION
+- Adresse e-mail et coordonnées
+- Liens vers les réseaux sociaux
+- Articles, photos et crédits photographiques
+- Mentions légales et politique de confidentialité
+- Nom de domaine, si vous en achetez un
